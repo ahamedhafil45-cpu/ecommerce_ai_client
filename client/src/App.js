@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import "./App.css";
-import LandingPage from "./pages/LandingPage";
-import LoginPage from "./pages/LoginPage";
-import SignupPage from "./pages/SignupPage";
+import LandingPage from "./pages/Landing";
+import LoginPage from "./pages/Login";
+import SignupPage from "./pages/Signup";
 
 export default function App() {
   const [page, setPage] = useState("landing");

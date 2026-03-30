@@ -1,0 +1,16 @@
+{
+  "name": "fullstack",
+  "version": "1.0.0",
+  "description": "Fullstack ecommerce application",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix client start",
+    "build": "npm --prefix client build",
+    "test": "npm --prefix client test",
+    "eject": "npm --prefix client eject",
+    "install": "npm --prefix client install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

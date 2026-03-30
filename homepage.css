@@ -1,0 +1,70 @@
+.hero {
+  text-align: center;
+  padding: 60px;
+  background: linear-gradient(to right, #4caf50, #81c784);
+  color: white;
+}
+
+.hero button {
+  padding: 12px 25px;
+  margin-top: 15px;
+  background: white;
+  color: green;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.title {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  padding: 20px;
+  background: #f1f1f1;
+  text-align: center;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: #dcedc8;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.product-card {
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.product-card button {
+  background: green;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.offer {
+  text-align: center;
+  padding: 40px;
+  background: #ffeb3b;
+}
